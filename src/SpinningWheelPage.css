@@ -1,0 +1,39 @@
+.spinning-wheel-page {
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Ensure full viewport coverage */
+body, html {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  width: 100vw !important;
+  height: 100vh !important;
+}
+
+#root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .spinning-wheel-page h1 {
+    font-size: 1.5rem !important;
+  }
+  
+  .spinning-wheel-page p {
+    font-size: 0.9rem !important;
+  }
+  
+  .spinning-wheel-page button {
+    padding: 10px 20px !important;
+    font-size: 0.9rem !important;
+  }
+}
